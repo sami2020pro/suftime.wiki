@@ -1,7 +1,7 @@
 Welcome to the suftime wiki!
 
 <img
-src="suftime/image/picture-of-suftime.png"
+src="/suftime/suftime/image/picture-of-suftime.png"
 raw=true
 alt="suftime | Simple Clock | GNU/Linux Distros"
 style="margin-right: 10px;"
