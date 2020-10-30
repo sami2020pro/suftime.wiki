@@ -1,6 +1,6 @@
 Welcome to the suftime wiki!
 
-![suftime | Simple Clock](https://github.com/sami2020pro/suftime/suftime/image/picture-of-suftime.png)
+![suftime | Simple Clock](https://github.com/sami2020pro/suftime/blob/main/suftime/image/picture-of-suftime.png)
 
 # Orders
 
