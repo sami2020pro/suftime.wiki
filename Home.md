@@ -1,11 +1,6 @@
 Welcome to the suftime wiki!
 
-<img
-src="/suftime/image/picture-of-suftime.png"
-raw=true
-alt="suftime | Simple Clock | GNU/Linux Distros"
-style="margin-right: 10px;"
-/>
+![suftime | Simple Clock](https://github.com/sami2020pro/suftime/suftime/image/picture-of-suftime.png)
 
 # Orders
 
