@@ -10,6 +10,11 @@ Welcome to the suftime wiki!
 
 <b>suftime --utc=true</b>
 
+<b>suftime --version=true</b>
+
 <b>suftime --local</b>
 
 <b>suftime --utc</b>
+
+<b>suftime --version</b>
+
